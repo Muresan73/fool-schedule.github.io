@@ -1,0 +1,1 @@
+# fool-schedule.github.io

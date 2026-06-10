@@ -1,0 +1,217 @@
+[
+  {
+    "week_number": 1,
+    "range": "May 25 — May 31",
+    "days": [
+      {
+        "date": "25/05",
+        "day": "Monday",
+        "people": 15,
+        "items": [
+          {"type": "SHIFT", "title": "Mediation | Zen room", "time": "8.00-9.00", "color": "blue"},
+          {"type": "EVENT", "title": "Fascia Manoeuvre | Dance Hall", "time": "8.30-9.30", "color": "green"}
+        ]
+      },
+      {
+        "date": "26/05",
+        "day": "Tuesday",
+        "people": 14,
+        "items": [
+          {"type": "SHIFT", "title": "Mediation | Zen room", "time": "8.00-9.00", "color": "blue"},
+          {"type": "EVENT", "title": "Fascia Manoeuvre | Dance Hall", "time": "8.30-9.30", "color": "green"}
+        ]
+      },
+      {
+        "date": "27/05",
+        "day": "Wednesday",
+        "people": 14,
+        "items": [
+          {"type": "SHIFT", "title": "Mediation | Zen room", "time": "8.00-9.00", "color": "blue"},
+          {"type": "EVENT", "title": "Circling | Dance Hall", "time": "11.00-13.00", "color": "green"}
+        ]
+      },
+      {
+        "date": "28/05",
+        "day": "Thursday",
+        "people": 12,
+        "items": [
+          {"type": "SHIFT", "title": "Mediation | Zen room", "time": "8.00-9.00", "color": "blue"}
+        ]
+      },
+      {
+        "date": "29/05",
+        "day": "Friday",
+        "people": 13,
+        "items": [
+          {"type": "SHIFT", "title": "Mediation | Zen room", "time": "8.00-9.00", "color": "blue"}
+        ]
+      },
+      {
+        "date": "30/05",
+        "day": "Saturday",
+        "people": 13,
+        "items": [
+          {"type": "SHIFT", "title": "Mediation | Zen room", "time": "8.00-9.00", "color": "blue"},
+          {"type": "LUNCH", "title": "Sueli", "time": "11-13", "color": "orange"},
+          {"type": "GATHERING", "title": "Fools Gathering | Octopus", "time": "19.30-20.30", "color": "purple"}
+        ]
+      },
+      {
+        "date": "31/05",
+        "day": "Sunday",
+        "people": 13,
+        "items": [
+          {"type": "SHIFT", "title": "Mediation | Zen room", "time": "8.00-9.00", "color": "blue"},
+          {"type": "LUNCH", "title": "Rose", "time": "11-13", "color": "orange"},
+          {"type": "DINNER", "title": "Saad", "time": "16-18", "color": "orange"},
+          {"type": "DINNER", "title": "Marei", "time": "Extra", "color": "orange"},
+          {"type": "OPEN NIGHT", "title": "Circling | TC House", "time": "19.15-21.30", "color": "purple"},
+          {"type": "FILM", "title": "Experimental Film Screening | Dance Hall", "time": "20.30-22.00", "color": "pink"}
+        ]
+      }
+    ],
+    "spacecare": "Kate (Octopus), Anja (Old House), Ian (Blue House), Rose (Dancehall)"
+  },
+  {
+    "week_number": 2,
+    "range": "June 01 — June 07",
+    "days": [
+      {
+        "date": "01/06",
+        "day": "Monday",
+        "people": 14,
+        "items": [
+          {"type": "SHIFT", "title": "NO CHEF", "time": "Morning", "color": "gray"}
+        ]
+      },
+      {
+        "date": "02/07",
+        "day": "Tuesday",
+        "people": 8,
+        "items": [
+          {"type": "SHIFT", "title": "NO CHEF", "time": "Morning", "color": "gray"}
+        ]
+      },
+      {
+        "date": "03/06",
+        "day": "Wednesday",
+        "people": 8,
+        "items": [
+          {"type": "SHIFT", "title": "NO CHEF", "time": "Morning", "color": "gray"},
+          {"type": "MEDITATION", "title": "Meditation | Dance Hall", "time": "10:00-12:00", "color": "green"}
+        ]
+      },
+      {
+        "date": "04/06",
+        "day": "Thursday",
+        "people": 8,
+        "items": [
+          {"type": "SHIFT", "title": "NO CHEF", "time": "Morning", "color": "gray"},
+          {"type": "EVENT", "title": "Circling | Dance Hall", "time": "11:00-13:00", "color": "green"}
+        ]
+      },
+      {
+        "date": "05/06",
+        "day": "Friday",
+        "people": 7,
+        "items": [
+          {"type": "SHIFT", "title": "NO CHEF", "time": "Morning", "color": "gray"},
+          {"type": "EVENT", "title": "Circling | Dance Hall", "time": "14:00-16:00", "color": "green"}
+        ]
+      },
+      {
+        "date": "06/06",
+        "day": "Saturday",
+        "people": 7,
+        "items": [
+          {"type": "LUNCH", "title": "Ghita", "time": "11-13", "color": "orange"},
+          {"type": "DINNER", "title": "Sue-Li", "time": "16-18", "color": "orange"},
+          {"type": "MEETING", "title": "Fools Meeting | Octopus", "time": "19:30", "color": "purple"}
+        ]
+      },
+      {
+        "date": "07/06",
+        "day": "Sunday",
+        "people": 9,
+        "items": [
+          {"type": "LECTURE", "title": "Math Lecture on Infinities | Octopus", "time": "20:00", "color": "blue"},
+          {"type": "PARTY", "title": "Dance Party | Dance Hall", "time": "19:30-22:00", "color": "purple"},
+          {"type": "CLEANING", "title": "Communal Cleaning | Gather at Octopus", "time": "10.30", "color": "gray"}
+        ]
+      }
+    ],
+    "spacecare": "Kate (Octopus), Marei (Old House)"
+  },
+  {
+    "week_number": 3,
+    "range": "June 08 — June 14",
+    "days": [
+      {
+        "date": "08/06",
+        "day": "Monday",
+        "people": 11,
+        "items": [
+          {"type": "SHIFT", "title": "NO CHEF", "time": "Morning", "color": "gray"}
+        ]
+      },
+      {
+        "date": "09/06",
+        "day": "Tuesday",
+        "people": 11,
+        "items": [
+          {"type": "SHIFT", "title": "NO CHEF", "time": "Morning", "color": "gray"}
+        ]
+      },
+      {
+        "date": "10/06",
+        "day": "Wednesday",
+        "people": 11,
+        "items": [
+          {"type": "SHIFT", "title": "NO CHEF", "time": "Morning", "color": "gray"},
+          {"type": "CEREMONY", "title": "Tea Ceremony | Dance Hall", "time": "9:00", "color": "yellow"},
+          {"type": "MEDITATION", "title": "Meditation | Dance Hall", "time": "10:00-12:00", "color": "green"}
+        ]
+      },
+      {
+        "date": "11/06",
+        "day": "Thursday",
+        "people": 11,
+        "items": [
+          {"type": "SHIFT", "title": "NO CHEF", "time": "Morning", "color": "gray"},
+          {"type": "EVENT", "title": "Fascia Manoeuvre | Dance Hall", "time": "8.30-9.30", "color": "green"}
+        ]
+      },
+      {
+        "date": "12/06",
+        "day": "Friday",
+        "people": 11,
+        "items": [
+          {"type": "SHIFT", "title": "NO CHEF", "time": "Morning", "color": "gray"},
+          {"type": "EVENT", "title": "Circling | Dance Hall", "time": "14:00-16:00", "color": "green"},
+          {"type": "BEACH", "title": "Beach", "time": "Afternoon", "color": "blue"}
+        ]
+      },
+      {
+        "date": "13/06",
+        "day": "Saturday",
+        "people": 11,
+        "items": [
+          {"type": "LUNCH", "title": "Ghita", "time": "11-13", "color": "orange"},
+          {"type": "FILM", "title": "Film Screening | Dance Hall", "time": "20:30-22:00", "color": "pink"},
+          {"type": "PARTY", "title": "Dance Party | Dance Hall", "time": "19:30-22:00", "color": "purple"}
+        ]
+      },
+      {
+        "date": "14/06",
+        "day": "Sunday",
+        "people": 11,
+        "items": [
+          {"type": "OPEN NIGHT", "title": "Circling | TC House", "time": "19:15-21:15", "color": "purple"},
+          {"type": "GENDERED", "title": "Men's / Women's Circling", "time": "19:30-21:30", "color": "purple"}
+        ]
+      }
+    ],
+    "spacecare": "Kate (Octopus), Sam (Old House)",
+    "note": "Sue-Li: No cooking shift commitment possible due to mystery operation timing this week."
+  }
+]
